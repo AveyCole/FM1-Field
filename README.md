@@ -1,5 +1,7 @@
 # FIELD
 
+[Support on Ko-fi](https://ko-fi.com/aveycole) | [Buy Me a Coffee](https://buymeacoffee.com/aveycole)
+
 An independent field-recording radio for the **M-VAVE FM-1**, powered by Radio Aporee.
 Browse the world, choose a country or state/province, and listen through a static globe UI.
 
@@ -218,3 +220,12 @@ all notices are retained in [LICENSING.md](LICENSING.md) and `LICENSES/`.
 Recordings come from [Radio Aporee](https://aporee.org/maps/) and retain their
 contributors' individual licences. Geography is made with Natural Earth (public domain).
 FIELD is independent of, and not endorsed by, Radio Aporee or M-VAVE.
+
+## Support
+<p align="center">
+  <img src="assets/cheddar-butt.jpg" width="260" alt="Gray and white cat yawning among dry oak leaves"><br>
+  <em>Cheddar Butt</em>
+</p>
+<p align="center">
+  <a href="https://ko-fi.com/aveycole">Support on Ko-fi</a> | <a href="https://buymeacoffee.com/aveycole">Buy Me a Coffee</a>
+</p>
